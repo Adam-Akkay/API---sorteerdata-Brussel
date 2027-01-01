@@ -4,7 +4,9 @@ Een publieke API die zegt waar huishoudelijk afval naartoe moet in het Brussels 
 
 > **Dit is geen officiële dienst.** Het is een schoolproject, niet verbonden aan Net Brussel. Bij twijfel geldt altijd de [sorteergids van Net Brussel](https://arp-gan.be/nl/sortering).
 
-**Publieke URL:** _nog in te vullen na publicatie op Render_
+**Publieke URL:** <https://sorteerhulp-brussel.onrender.com>
+
+**Documentatie:** <https://sorteerhulp-brussel.onrender.com/docs>
 
 ## Doel
 
