@@ -1,0 +1,15 @@
+# Render leest dit bestand om de webservice automatisch in te stellen.
+services:
+  - type: web
+    name: sorteerhulp-brussel
+    runtime: python
+    plan: free
+    region: frankfurt
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false # Render vraagt de sleutel in het dashboard; hij staat niet in de code
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-120b

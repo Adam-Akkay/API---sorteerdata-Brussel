@@ -1,0 +1,3 @@
+# Alleen nodig op je eigen computer, om de tests uit te voeren.
+-r requirements.txt
+pytest==9.2.0
